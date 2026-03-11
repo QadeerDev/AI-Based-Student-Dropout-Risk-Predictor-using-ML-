@@ -87,8 +87,8 @@ Capstone Project/
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/student-dropout-prediction.git
-cd student-dropout-prediction
+git clone https://github.com/QadeerDev/AI-Based-Student-Dropout-Risk-Predictor-using-ML-.git
+cd AI-Based-Student-Dropout-Risk-Predictor-using-ML
 
 # Create and activate a virtual environment
 python -m venv venv
@@ -264,7 +264,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](./LICEN
 
 <div align="center">
 
-**Made with ❤️ by Kenneth Paul Cortez — Machine Learning Capstone Project**
+**Made with ❤️ by QadeerDev — Machine Learning Capstone Project**
 
 [⭐ Star this repo](https://github.com/your-username/student-dropout-prediction) • [🐛 Report Bug](https://github.com/your-username/student-dropout-prediction/issues) • [💡 Request Feature](https://github.com/your-username/student-dropout-prediction/issues/new)
 
